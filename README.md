@@ -1,9 +1,8 @@
-# Heart Disease Prediction using KNN (K-Nearest Neighbors)
+# Heart Disease Prediction using Logistic Regression:
 
 This project is a Machine Learning Classification System that predicts whether a person has Heart Disease or No Heart Disease based on medical features such as age, cholesterol, blood pressure, chest pain type, etc.
 
-The main model used in this project is K-Nearest Neighbors (KNN).
-
+The main model used in this project is Logistic Regression 
 ## Project Overview
 
 Heart disease is one of the leading causes of death worldwide.
@@ -23,18 +22,18 @@ Load and understand the heart disease dataset
 
 Perform preprocessing and feature selection
 
-Train a KNN classification model
+Train a Logistic Regression classification model
 
 Evaluate the model using classification metrics
 
 Predict heart disease based on input features
 
 ## Model Used
-### K-Nearest Neighbors (KNN)
+### Logistic Regression 
 
 A simple and effective classification algorithm
 
-Predicts based on the nearest K neighbors
+Predicts based on the linear equation and sigmoid function.
 
 Works well for classification when features are scaled properly
 
@@ -80,7 +79,7 @@ Scikit-learn
 
 ## Model Evaluation
 
-### The KNN model is evaluated using:
+### The Logistic model is evaluated using:
 
 Accuracy Score
 
@@ -95,7 +94,7 @@ Heart-Disease-Prediction/
 
 ## Results
 
-### The KNN model predicts whether a person is likely to have:
+### The Logistic model predicts whether a person is likely to have:
 
 Heart Disease
 or
